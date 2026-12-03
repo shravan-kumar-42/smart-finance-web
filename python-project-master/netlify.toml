@@ -1,0 +1,8 @@
+[build]
+  command = "cd web_app && npm install && npm run build"
+  publish = "web_app/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

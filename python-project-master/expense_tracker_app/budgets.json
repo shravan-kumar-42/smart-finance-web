@@ -1,0 +1,20 @@
+{
+    "budgets": {
+        "Housing & Rent": 20000.0,
+        "Utilities & Bills": 5000.0,
+        "Food & Dining": 12000.0,
+        "Transportation": 5000.0,
+        "Shopping & Apparel": 8000.0,
+        "Electronics & Gadgets": 10000.0,
+        "Entertainment": 4000.0,
+        "Subscriptions": 2000.0,
+        "Health & Medical": 4000.0,
+        "Investments & SIP": 12000.0,
+        "Travel & Vacations": 10000.0,
+        "Education & Books": 4000.0,
+        "Miscellaneous": 3000.0
+    },
+    "last_updated": "2026-08-07T00:00:00",
+    "budget_period": "monthly",
+    "version": "1.0"
+}
